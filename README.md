@@ -10,6 +10,14 @@
 
 A one-page CV and resume for students and graduates of the University of St Andrews in St Andrews, Scotland, applying in software and IT: education, experience, projects and technical skills. Single column, easy to read and friendly to applicant tracking systems. Edit it online and let the built-in AI assistant customise it for you. Free to start, no card needed.
 
+## Who this is for
+
+Students and graduates of University of St Andrews (ST ANDREWS) writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+University of St Andrews resume template, University of St Andrews resume, University of St Andrews CV, ST ANDREWS resume template, US Letter resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
